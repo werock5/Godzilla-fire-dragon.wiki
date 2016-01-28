@@ -1,0 +1,2 @@
+Welcome to the Godzilla-fire-dragon wiki!
+this is a software developed for easy browsing and accessing.Mozilla Firefox was our inspiration to create this page. Happy browsing!This is a pool of information and provides you quick search.Also matches strings based on keyword search. 
